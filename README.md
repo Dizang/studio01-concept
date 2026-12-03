@@ -1,5 +1,7 @@
 # Storefront concept sample
 
+**Live:** https://dizang.github.io/studio01-concept/ — static concept only, not a Shopify store and not real commerce.
+
 Static, offline-first concept page created from the currently confirmed project brief. Open `index.html` in a browser.
 
 ## What is represented
