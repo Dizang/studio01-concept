@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f6">
+  <meta name="description" content="A clothing collection shaped by its creator and community.">
+  <title>Studio 01 — Clothing</title>
+  <link rel="stylesheet" href="ds/styles.css">
+  <link rel="stylesheet" href="app.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Studio 01 home">STUDIO <span>01</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#collection">Collection</a>
+      <a href="#approach">Our approach</a>
+    </nav>
+    <a class="header-cta" href="#collection">Shop <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <p class="hero-ghost" aria-hidden="true" data-depth data-depth-strength="-84px">STUDIO</p>
+      <div class="hero-copy" data-fx-enter data-depth data-depth-strength="30px">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> California · Clothing</p>
+        <h1 id="hero-title">A little more <em>you.</em></h1>
+        <p class="hero-intro">Clothing for the life you actually live. The first collection is taking shape.</p>
+        <a class="button button-dark" href="#collection">Explore the collection <span aria-hidden="true">↓</span></a>
+        <p class="hero-note">A creator-led point of view. Room for your own.</p>
+      </div>
+      <figure class="hero-photo photo-slot" data-photo-slot data-tilt data-depth data-depth-strength="-52px" aria-label="Hero photography direction">
+        <div class="photo-slot-mark" aria-hidden="true">S<span>01</span></div>
+        <figcaption><span class="photo-label">PHOTO</span> Creator wearing a confirmed launch piece in natural light; relaxed, candid framing.</figcaption>
+      </figure>
+      <div class="hero-index" aria-hidden="true">01 — 03</div>
+    </section>
+
+    <section class="collection section-wrap" id="collection" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">The collection <span class="eyebrow-rule" aria-hidden="true"></span></p>
+          <h2 id="collection-title">First pieces,<br><em>thoughtfully chosen.</em></h2>
+        </div>
+        <p class="section-side-note">A small beginning, with space to grow.</p>
+      </div>
+
+      <div class="slider" data-slider>
+        <div class="slider-viewport" data-slider-viewport role="group" aria-roledescription="carousel" aria-label="The collection: three pieces">
+          <ul class="slider-track" data-slider-track>
+            <li class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+              <article class="product-card" data-reveal>
+                <a class="product-image photo-slot" href="#product-details" aria-label="View details for Piece 01">
+                  <span class="product-number">01</span>
+                  <span class="photo-label">PHOTO</span>
+                  <span class="slot-copy">On-body front view<br>of confirmed piece</span>
+                  <span class="card-arrow" aria-hidden="true">↗</span>
+                </a>
+                <div class="product-meta"><h3>Piece 01</h3><span>Colour + size options</span></div>
+              </article>
+            </li>
+            <li class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+              <article class="product-card" data-reveal>
+                <a class="product-image photo-slot product-image-alt" href="#product-details" aria-label="View details for Piece 02">
+                  <span class="product-number">02</span>
+                  <span class="photo-label">PHOTO</span>
+                  <span class="slot-copy">On-body front view<br>of confirmed piece</span>
+                  <span class="card-arrow" aria-hidden="true">↗</span>
+                </a>
+                <div class="product-meta"><h3>Piece 02</h3><span>Colour + size options</span></div>
+              </article>
+            </li>
+            <li class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+              <article class="product-card" data-reveal>
+                <a class="product-image photo-slot product-image-third" href="#product-details" aria-label="View details for Piece 03">
+                  <span class="product-number">03</span>
+                  <span class="photo-label">PHOTO</span>
+                  <span class="slot-copy">On-body front view<br>of confirmed piece</span>
+                  <span class="card-arrow" aria-hidden="true">↗</span>
+                </a>
+                <div class="product-meta"><h3>Piece 03</h3><span>Colour + size options</span></div>
+              </article>
+            </li>
+          </ul>
+        </div>
+
+        <div class="slider-controls">
+          <div class="slider-buttons">
+            <button class="slider-btn" type="button" data-slider-prev aria-label="Previous piece"><span aria-hidden="true">←</span></button>
+            <button class="slider-btn" type="button" data-slider-next aria-label="Next piece"><span aria-hidden="true">→</span></button>
+          </div>
+          <ol class="slider-dots" data-slider-dots aria-label="Choose a piece">
+            <li><button class="slider-dot is-current" type="button" data-slide-to="0" aria-label="Show piece 1" aria-current="true"></button></li>
+            <li><button class="slider-dot" type="button" data-slide-to="1" aria-label="Show piece 2"></button></li>
+            <li><button class="slider-dot" type="button" data-slide-to="2" aria-label="Show piece 3"></button></li>
+          </ol>
+          <p class="slider-status" role="status" aria-live="polite" data-slider-status>Piece 1 of 3</p>
+        </div>
+        <div class="slider-rail" aria-hidden="true"><span data-slider-rail></span></div>
+      </div>
+      <p class="collection-footnote">A few good pieces to start. More can follow.</p>
+    </section>
+
+    <section class="details-band" id="product-details" aria-labelledby="details-title">
+      <div class="details-mark" aria-hidden="true" data-depth data-depth-strength="-46px">S<span>01</span></div>
+      <div class="details-copy" data-depth data-depth-strength="22px">
+        <p class="eyebrow">The details matter</p>
+        <h2 id="details-title">Know what<br>you’re choosing.</h2>
+        <p>Fit notes, fabric and care, available colours and sizes, plus delivery and returns information—clearly set out with each piece.</p>
+      </div>
+      <div class="details-list" id="approach">
+        <div><span>01</span><p>Clear fit and size guidance</p></div>
+        <div><span>02</span><p>Honest product photography</p></div>
+        <div><span>03</span><p>Shipping and returns, up front</p></div>
+      </div>
+    </section>
+
+    <section class="closing section-wrap" aria-labelledby="closing-title">
+      <p class="eyebrow">A small beginning</p>
+      <h2 id="closing-title" data-depth data-depth-strength="24px">Made to feel<br><em>like your own.</em></h2>
+      <a class="button button-light" href="#collection">Back to the collection <span aria-hidden="true">↑</span></a>
+      <p class="region-note">Launching in California.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="#top">STUDIO <span>01</span></a>
+    <p>Clothing, with a point of view.</p>
+    <a href="#top" class="back-top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
